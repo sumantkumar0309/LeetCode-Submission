@@ -17,7 +17,7 @@ public:
                     st = mid+1;
                 }
             }else{  // Right is sorted
-                if(tar >= arr[mid+1] && tar <= arr[end] ){
+                if(tar >= arr[mid] && tar <= arr[end] ){
                     st = mid + 1;
                     
                 }else{
