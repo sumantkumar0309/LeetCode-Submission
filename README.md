@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/sumantkumar0309/LeetCode-Submission/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/sumantkumar0309/LeetCode-Submission/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sumantkumar0309/LeetCode-Submission/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/sumantkumar0309/LeetCode-Submission/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 ## Hash Table
 |  |
 | ------- |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/sumantkumar0309/LeetCode-Submission/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/sumantkumar0309/LeetCode-Submission/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/sumantkumar0309/LeetCode-Submission/tree/master/0088-merge-sorted-array) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/sumantkumar0309/LeetCode-Submission/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 ## Dynamic Programming
 |  |
 | ------- |
